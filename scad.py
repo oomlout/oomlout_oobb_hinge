@@ -226,7 +226,8 @@ def get_hinge(thing, **kwargs):
         p3 = copy.deepcopy(kwargs)
         p3["type"] = "positive"
         p3["shape"] = f"oobb_rounded_rectangle_rounded"    
-        wid = ((width-1) * 15) - 1
+        wid_extra = 3
+        wid = ((width-1) * 15) - 1 + wid_extra
         hei = ((height) * 15) - 1
         dep = (depth)
         size = [wid, hei, dep]
@@ -235,7 +236,7 @@ def get_hinge(thing, **kwargs):
         #p3["holes"] = True         uncomment to include default holes
         #p3["m"] = "#"
         pos1 = copy.deepcopy(pos)         
-        pos1[0] += -0.5 * 15
+        pos1[0] += -0.5 * 15 + wid_extra/2
         p3["radius_rounded"] = 1
         p3["pos"] = pos1
         oobb_base.append_full(thing,**p3)
@@ -250,10 +251,10 @@ def get_hinge(thing, **kwargs):
         p3["holes"] = "perimeter"
         pos1 = copy.deepcopy(pos)
         pos1[0] += -0.5 * 15     
-        
+        p3["radius_name"] = "m3"
         p3["pos"] = pos1
         #p3["m"] = "#"
-        #oobb_base.append_full(thing,**p3)
+        oobb_base.append_full(thing,**p3)
 
     #add hole and screws
     shift_x = (width-1) * 15 - 15/2
@@ -300,7 +301,7 @@ def get_hinge(thing, **kwargs):
         p6["depth"] = ((height * 15)-1) /2
         oobb_base.append_full(thing,**p6)
     #rounded rectangle tounded to hold screw
-    clearance = 0.5
+    clearance = 0.1
     dep = 7.5 - clearance
     dep_hinge_tooth = dep
     
