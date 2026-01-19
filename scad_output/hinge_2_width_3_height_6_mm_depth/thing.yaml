@@ -1,0 +1,7256 @@
+classification: project
+color: oomlout_oobb_hinge
+description_extra: ''
+description_main: hinge_2_width_3_height_6_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+id: project_github_oomlout_oomlout_oobb_hinge_hinge_2_width_3_height_6_mm_depth
+id_oobb: oobb_part_oomlout_oobb_hinge_hinge_2_width_3_height_6_mm_depth
+kwargs:
+  filter: ''
+  height: 3
+  modes:
+  - 3dpr
+  navigation: false
+  oomp_classification: project
+  oomp_color: oomlout_oobb_hinge
+  oomp_description_extra: ''
+  oomp_description_main: hinge_2_width_3_height_6_mm_depth
+  oomp_manufacturer: ''
+  oomp_mode: project
+  oomp_part_number: ''
+  oomp_run: false
+  oomp_size: oomlout
+  oomp_type: github
+  overwrite: true
+  thickness: 6
+  type: oomlout_oobb_hinge_hinge
+  width: 2
+manufacturer: ''
+name: hinge
+part_number: ''
+project_name: C:\gh\oomlout_oobb_hinge
+size: oomlout
+thing:
+  classification: oobb
+  color: ''
+  components:
+  - - objects:
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 1
+        r: 5
+        shape: rounded_rectangle
+        size:
+        - 14
+        - 44
+        - 4
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 4
+        shape: rounded_rectangle
+        size:
+        - 12
+        - 42
+        - 1
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 5
+        r: 4
+        shape: rounded_rectangle
+        size:
+        - 12
+        - 42
+        - 1
+        type: positive
+        width: 2
+      - - - depth: 34
+            h: 34
+            height: 3
+            inclusion: laser
+            pos: &id001
+            - 6.0
+            - 17.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id002
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 34
+            h: 34
+            height: 3
+            inclusion: 3dpr
+            pos: *id001
+            r: 1
+            rot: *id002
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 34
+            h: 34
+            height: 3
+            inclusion: 'true'
+            pos: *id001
+            r: 1
+            radius: 1
+            rot: *id002
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 34
+            h: 34
+            height: 3
+            inclusion: laser
+            pos: &id003
+            - -6.0
+            - 17.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id004
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 34
+            h: 34
+            height: 3
+            inclusion: 3dpr
+            pos: *id003
+            r: 1
+            rot: *id004
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 34
+            h: 34
+            height: 3
+            inclusion: 'true'
+            pos: *id003
+            r: 1
+            radius: 1
+            rot: *id004
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 34
+            h: 34
+            height: 3
+            inclusion: laser
+            pos: &id005
+            - 6.0
+            - 17.0
+            - 5.0
+            r: 1
+            radius: 1
+            rot: &id006
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 34
+            h: 34
+            height: 3
+            inclusion: 3dpr
+            pos: *id005
+            r: 1
+            rot: *id006
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 34
+            h: 34
+            height: 3
+            inclusion: 'true'
+            pos: *id005
+            r: 1
+            radius: 1
+            rot: *id006
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 34
+            h: 34
+            height: 3
+            inclusion: laser
+            pos: &id007
+            - -6.0
+            - 17.0
+            - 5.0
+            r: 1
+            radius: 1
+            rot: &id008
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 34
+            h: 34
+            height: 3
+            inclusion: 3dpr
+            pos: *id007
+            r: 1
+            rot: *id008
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 34
+            h: 34
+            height: 3
+            inclusion: 'true'
+            pos: *id007
+            r: 1
+            radius: 1
+            rot: *id008
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 4
+            h: 4
+            height: 3
+            inclusion: laser
+            pos: &id009
+            - -2.0
+            - 21.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id010
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 4
+            h: 4
+            height: 3
+            inclusion: 3dpr
+            pos: *id009
+            r: 1
+            rot: *id010
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 4
+            h: 4
+            height: 3
+            inclusion: 'true'
+            pos: *id009
+            r: 1
+            radius: 1
+            rot: *id010
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 4
+            h: 4
+            height: 3
+            inclusion: laser
+            pos: &id011
+            - -2.0
+            - -21.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id012
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 4
+            h: 4
+            height: 3
+            inclusion: 3dpr
+            pos: *id011
+            r: 1
+            rot: *id012
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 4
+            h: 4
+            height: 3
+            inclusion: 'true'
+            pos: *id011
+            r: 1
+            radius: 1
+            rot: *id012
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 4
+            h: 4
+            height: 3
+            inclusion: laser
+            pos: &id013
+            - -2.0
+            - 21.0
+            - 5.0
+            r: 1
+            radius: 1
+            rot: &id014
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 4
+            h: 4
+            height: 3
+            inclusion: 3dpr
+            pos: *id013
+            r: 1
+            rot: *id014
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 4
+            h: 4
+            height: 3
+            inclusion: 'true'
+            pos: *id013
+            r: 1
+            radius: 1
+            rot: *id014
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 4
+            h: 4
+            height: 3
+            inclusion: laser
+            pos: &id015
+            - -2.0
+            - -21.0
+            - 5.0
+            r: 1
+            radius: 1
+            rot: &id016
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 4
+            h: 4
+            height: 3
+            inclusion: 3dpr
+            pos: *id015
+            r: 1
+            rot: *id016
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 4
+            h: 4
+            height: 3
+            inclusion: 'true'
+            pos: *id015
+            r: 1
+            radius: 1
+            rot: *id016
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3
+            pos: &id017
+            - -2.0
+            - -17.0
+            - 1
+            r: 5
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3
+            pos:
+            - 2.0
+            - -17.0
+            - 1
+            r: 5
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3
+            pos:
+            - 2.0
+            - 17.0
+            - 1
+            r: 5
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3
+            pos:
+            - -2.0
+            - 17.0
+            - 1
+            r: 5
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3
+            pos:
+            - -2.0
+            - -17.0
+            - 5
+            r: 5
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3
+            pos:
+            - 2.0
+            - -17.0
+            - 5
+            r: 5
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3
+            pos:
+            - 2.0
+            - 17.0
+            - 5
+            r: 5
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3
+            pos:
+            - -2.0
+            - 17.0
+            - 5
+            r: 5
+            shape: oring
+            type: positive
+            width: 2
+      - depth: 2
+        height: 3
+        id: 3
+        pos: *id017
+        r: 5
+        shape: oring
+        type: positive
+        width: 2
+      pos:
+      - -7.5
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+  - - objects:
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id018
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id018
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id018
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -6.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      - - depth: 6
+          h: 1.9
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id019
+          - 0
+          - 0
+          - -6.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id019
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id019
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -6.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id020
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id020
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id020
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -6.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      pos:
+      - 7.5
+      - -22.0
+      - 7
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - objects:
+      - - depth: 22.0
+          h: 1.7
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id021
+          - 0
+          - 0
+          - -22.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id021
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id021
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 1.9
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id022
+          - 0
+          - 0
+          - -22.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id022
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id022
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 1.7
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id023
+          - 0
+          - 0
+          - -22.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id023
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id023
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      pos:
+      - 7.5
+      - -22.0
+      - 7
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - objects:
+      - - depth: 8
+          h: 1.7
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 8
+          h: 8
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id024
+          - 0
+          - 0
+          - -8.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 8
+          h: 8
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id024
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 8
+          h: 8
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id024
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -8.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      - - depth: 8
+          h: 1.9
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 8
+          h: 8
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id025
+          - 0
+          - 0
+          - -8.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 8
+          h: 8
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id025
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 8
+          h: 8
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id025
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -8.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      - - depth: 8
+          h: 1.7
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 8
+          h: 8
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id026
+          - 0
+          - 0
+          - -8.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 8
+          h: 8
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id026
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 8
+          h: 8
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id026
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -8.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      pos:
+      - 7.5
+      - -22.0
+      - 7
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - objects:
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id027
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id027
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id027
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -6.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      - - depth: 6
+          h: 1.9
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id028
+          - 0
+          - 0
+          - -6.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id028
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id028
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -6.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id029
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id029
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id029
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          - - - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 2
+              - - - - height: 3
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 2
+          pos:
+          - 0
+          - 0
+          - -6.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      pos:
+      - 7.5
+      - 22.0
+      - 7
+      rot:
+      - 270
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - objects:
+      - - depth: 22.0
+          h: 1.7
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id030
+          - 0
+          - 0
+          - -22.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id030
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id030
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 1.9
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id031
+          - 0
+          - 0
+          - -22.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id031
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id031
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 1.7
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id032
+          - 0
+          - 0
+          - -22.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id032
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 22.0
+          h: 22.0
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id032
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      pos:
+      - 7.5
+      - 22.0
+      - 7
+      rot:
+      - 270
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - objects:
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 1
+        r: 5.0
+        shape: rounded_rectangle
+        size:
+        - 10
+        - 12.0
+        - 5.0
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 4.0
+        shape: rounded_rectangle
+        size:
+        - 8
+        - 10.0
+        - 1
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 6.0
+        r: 4.0
+        shape: rounded_rectangle
+        size:
+        - 8
+        - 10.0
+        - 1
+        type: positive
+        width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id033
+            - 4.0
+            - 1.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id034
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id033
+            r: 1
+            rot: *id034
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id033
+            r: 1
+            radius: 1
+            rot: *id034
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id035
+            - -4.0
+            - 1.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id036
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id035
+            r: 1
+            rot: *id036
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id035
+            r: 1
+            radius: 1
+            rot: *id036
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id037
+            - 4.0
+            - 1.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id038
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id037
+            r: 1
+            rot: *id038
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id037
+            r: 1
+            radius: 1
+            rot: *id038
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id039
+            - -4.0
+            - 1.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id040
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id039
+            r: 1
+            rot: *id040
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id039
+            r: 1
+            radius: 1
+            rot: *id040
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id041
+            - 0.0
+            - 5.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id042
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id041
+            r: 1
+            rot: *id042
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id041
+            r: 1
+            radius: 1
+            rot: *id042
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id043
+            - 0.0
+            - -5.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id044
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id043
+            r: 1
+            rot: *id044
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id043
+            r: 1
+            radius: 1
+            rot: *id044
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id045
+            - 0.0
+            - 5.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id046
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id045
+            r: 1
+            rot: *id046
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id045
+            r: 1
+            radius: 1
+            rot: *id046
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id047
+            - 0.0
+            - -5.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id048
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id047
+            r: 1
+            rot: *id048
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id047
+            r: 1
+            radius: 1
+            rot: *id048
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos: &id049
+            - 0.0
+            - -1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - depth: 2
+        height: 3
+        id: 3.0
+        pos: *id049
+        r: 5.0
+        shape: oring
+        type: positive
+        width: 2
+      pos:
+      - 7.5
+      - -15.0
+      - 6.0
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+  - - objects:
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 1
+        r: 5.0
+        shape: rounded_rectangle
+        size:
+        - 10
+        - 12.0
+        - 5.0
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 4.0
+        shape: rounded_rectangle
+        size:
+        - 8
+        - 10.0
+        - 1
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 6.0
+        r: 4.0
+        shape: rounded_rectangle
+        size:
+        - 8
+        - 10.0
+        - 1
+        type: positive
+        width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id050
+            - 4.0
+            - 1.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id051
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id050
+            r: 1
+            rot: *id051
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id050
+            r: 1
+            radius: 1
+            rot: *id051
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id052
+            - -4.0
+            - 1.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id053
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id052
+            r: 1
+            rot: *id053
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id052
+            r: 1
+            radius: 1
+            rot: *id053
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id054
+            - 4.0
+            - 1.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id055
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id054
+            r: 1
+            rot: *id055
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id054
+            r: 1
+            radius: 1
+            rot: *id055
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id056
+            - -4.0
+            - 1.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id057
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id056
+            r: 1
+            rot: *id057
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id056
+            r: 1
+            radius: 1
+            rot: *id057
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id058
+            - 0.0
+            - 5.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id059
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id058
+            r: 1
+            rot: *id059
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id058
+            r: 1
+            radius: 1
+            rot: *id059
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id060
+            - 0.0
+            - -5.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id061
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id060
+            r: 1
+            rot: *id061
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id060
+            r: 1
+            radius: 1
+            rot: *id061
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id062
+            - 0.0
+            - 5.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id063
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id062
+            r: 1
+            rot: *id063
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id062
+            r: 1
+            radius: 1
+            rot: *id063
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id064
+            - 0.0
+            - -5.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id065
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id064
+            r: 1
+            rot: *id065
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id064
+            r: 1
+            radius: 1
+            rot: *id065
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos: &id066
+            - 0.0
+            - -1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - depth: 2
+        height: 3
+        id: 3.0
+        pos: *id066
+        r: 5.0
+        shape: oring
+        type: positive
+        width: 2
+      pos:
+      - 7.5
+      - -0.25
+      - 6.0
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+  - - objects:
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 1
+        r: 5.0
+        shape: rounded_rectangle
+        size:
+        - 10
+        - 12.0
+        - 5.0
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 4.0
+        shape: rounded_rectangle
+        size:
+        - 8
+        - 10.0
+        - 1
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 6.0
+        r: 4.0
+        shape: rounded_rectangle
+        size:
+        - 8
+        - 10.0
+        - 1
+        type: positive
+        width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id067
+            - 4.0
+            - 1.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id068
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id067
+            r: 1
+            rot: *id068
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id067
+            r: 1
+            radius: 1
+            rot: *id068
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id069
+            - -4.0
+            - 1.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id070
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id069
+            r: 1
+            rot: *id070
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id069
+            r: 1
+            radius: 1
+            rot: *id070
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id071
+            - 4.0
+            - 1.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id072
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id071
+            r: 1
+            rot: *id072
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id071
+            r: 1
+            radius: 1
+            rot: *id072
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: laser
+            pos: &id073
+            - -4.0
+            - 1.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id074
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id073
+            r: 1
+            rot: *id074
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 2.0
+            h: 2.0
+            height: 3
+            inclusion: 'true'
+            pos: *id073
+            r: 1
+            radius: 1
+            rot: *id074
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id075
+            - 0.0
+            - 5.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id076
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id075
+            r: 1
+            rot: *id076
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id075
+            r: 1
+            radius: 1
+            rot: *id076
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id077
+            - 0.0
+            - -5.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id078
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id077
+            r: 1
+            rot: *id078
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id077
+            r: 1
+            radius: 1
+            rot: *id078
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id079
+            - 0.0
+            - 5.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id080
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id079
+            r: 1
+            rot: *id080
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id079
+            r: 1
+            radius: 1
+            rot: *id080
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: laser
+            pos: &id081
+            - 0.0
+            - -5.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id082
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 3dpr
+            pos: *id081
+            r: 1
+            rot: *id082
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0.0
+            h: 0.0
+            height: 3
+            inclusion: 'true'
+            pos: *id081
+            r: 1
+            radius: 1
+            rot: *id082
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos: &id083
+            - 0.0
+            - -1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 1
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - -1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 3.0
+            pos:
+            - 0.0
+            - 1.0
+            - 6.0
+            r: 5.0
+            shape: oring
+            type: positive
+            width: 2
+      - depth: 2
+        height: 3
+        id: 3.0
+        pos: *id083
+        r: 5.0
+        shape: oring
+        type: positive
+        width: 2
+      pos:
+      - 7.5
+      - 14.75
+      - 6.0
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+  - - objects:
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 1
+        r: 3
+        shape: rounded_rectangle
+        size:
+        - 20
+        - 6
+        - 5.0
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 2
+        shape: rounded_rectangle
+        size:
+        - 18
+        - 4
+        - 1
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 6.0
+        r: 2
+        shape: rounded_rectangle
+        size:
+        - 18
+        - 4
+        - 1
+        type: positive
+        width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id084
+            - 9.0
+            - 0.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id085
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id084
+            r: 1
+            rot: *id085
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id084
+            r: 1
+            radius: 1
+            rot: *id085
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id086
+            - -9.0
+            - 0.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id087
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id086
+            r: 1
+            rot: *id087
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id086
+            r: 1
+            radius: 1
+            rot: *id087
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id088
+            - 9.0
+            - 0.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id089
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id088
+            r: 1
+            rot: *id089
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id088
+            r: 1
+            radius: 1
+            rot: *id089
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id090
+            - -9.0
+            - 0.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id091
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id090
+            r: 1
+            rot: *id091
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id090
+            r: 1
+            radius: 1
+            rot: *id091
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id092
+            - -7.0
+            - 2.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id093
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id092
+            r: 1
+            rot: *id093
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id092
+            r: 1
+            radius: 1
+            rot: *id093
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id094
+            - -7.0
+            - -2.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id095
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id094
+            r: 1
+            rot: *id095
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id094
+            r: 1
+            radius: 1
+            rot: *id095
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id096
+            - -7.0
+            - 2.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id097
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id096
+            r: 1
+            rot: *id097
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id096
+            r: 1
+            radius: 1
+            rot: *id097
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id098
+            - -7.0
+            - -2.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id099
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id098
+            r: 1
+            rot: *id099
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id098
+            r: 1
+            radius: 1
+            rot: *id099
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos: &id100
+            - -7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - depth: 2
+        height: 3
+        id: 1
+        pos: *id100
+        r: 3
+        shape: oring
+        type: positive
+        width: 2
+      pos:
+      - 0.5
+      - -15.0
+      - 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+  - - objects:
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 1
+        r: 3
+        shape: rounded_rectangle
+        size:
+        - 20
+        - 6
+        - 5.0
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 2
+        shape: rounded_rectangle
+        size:
+        - 18
+        - 4
+        - 1
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 6.0
+        r: 2
+        shape: rounded_rectangle
+        size:
+        - 18
+        - 4
+        - 1
+        type: positive
+        width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id101
+            - 9.0
+            - 0.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id102
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id101
+            r: 1
+            rot: *id102
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id101
+            r: 1
+            radius: 1
+            rot: *id102
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id103
+            - -9.0
+            - 0.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id104
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id103
+            r: 1
+            rot: *id104
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id103
+            r: 1
+            radius: 1
+            rot: *id104
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id105
+            - 9.0
+            - 0.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id106
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id105
+            r: 1
+            rot: *id106
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id105
+            r: 1
+            radius: 1
+            rot: *id106
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id107
+            - -9.0
+            - 0.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id108
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id107
+            r: 1
+            rot: *id108
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id107
+            r: 1
+            radius: 1
+            rot: *id108
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id109
+            - -7.0
+            - 2.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id110
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id109
+            r: 1
+            rot: *id110
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id109
+            r: 1
+            radius: 1
+            rot: *id110
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id111
+            - -7.0
+            - -2.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id112
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id111
+            r: 1
+            rot: *id112
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id111
+            r: 1
+            radius: 1
+            rot: *id112
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id113
+            - -7.0
+            - 2.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id114
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id113
+            r: 1
+            rot: *id114
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id113
+            r: 1
+            radius: 1
+            rot: *id114
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id115
+            - -7.0
+            - -2.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id116
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id115
+            r: 1
+            rot: *id116
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id115
+            r: 1
+            radius: 1
+            rot: *id116
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos: &id117
+            - -7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - depth: 2
+        height: 3
+        id: 1
+        pos: *id117
+        r: 3
+        shape: oring
+        type: positive
+        width: 2
+      pos:
+      - 0.5
+      - -0.25
+      - 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+  - - objects:
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 1
+        r: 3
+        shape: rounded_rectangle
+        size:
+        - 20
+        - 6
+        - 5.0
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 2
+        shape: rounded_rectangle
+        size:
+        - 18
+        - 4
+        - 1
+        type: positive
+        width: 2
+      - height: 3
+        pos:
+        - 0
+        - 0
+        - 6.0
+        r: 2
+        shape: rounded_rectangle
+        size:
+        - 18
+        - 4
+        - 1
+        type: positive
+        width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id118
+            - 9.0
+            - 0.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id119
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id118
+            r: 1
+            rot: *id119
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id118
+            r: 1
+            radius: 1
+            rot: *id119
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id120
+            - -9.0
+            - 0.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id121
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id120
+            r: 1
+            rot: *id121
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id120
+            r: 1
+            radius: 1
+            rot: *id121
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id122
+            - 9.0
+            - 0.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id123
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id122
+            r: 1
+            rot: *id123
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id122
+            r: 1
+            radius: 1
+            rot: *id123
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 0
+            h: 0
+            height: 3
+            inclusion: laser
+            pos: &id124
+            - -9.0
+            - 0.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id125
+            - 90
+            - 0
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 3dpr
+            pos: *id124
+            r: 1
+            rot: *id125
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 0
+            h: 0
+            height: 3
+            inclusion: 'true'
+            pos: *id124
+            r: 1
+            radius: 1
+            rot: *id125
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id126
+            - -7.0
+            - 2.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id127
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id126
+            r: 1
+            rot: *id127
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id126
+            r: 1
+            radius: 1
+            rot: *id127
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id128
+            - -7.0
+            - -2.0
+            - 1.0
+            r: 1
+            radius: 1
+            rot: &id129
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id128
+            r: 1
+            rot: *id129
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id128
+            r: 1
+            radius: 1
+            rot: *id129
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id130
+            - -7.0
+            - 2.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id131
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id130
+            r: 1
+            rot: *id131
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id130
+            r: 1
+            radius: 1
+            rot: *id131
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 14
+            h: 14
+            height: 3
+            inclusion: laser
+            pos: &id132
+            - -7.0
+            - -2.0
+            - 6.0
+            r: 1
+            radius: 1
+            rot: &id133
+            - 0
+            - 90
+            - 0
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 3dpr
+            pos: *id132
+            r: 1
+            rot: *id133
+            shape: cylinder
+            type: positive
+            width: 2
+          - depth: 14
+            h: 14
+            height: 3
+            inclusion: 'true'
+            pos: *id132
+            r: 1
+            radius: 1
+            rot: *id133
+            shape: cylinder
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos: &id134
+            - -7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 1
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - 7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - - - depth: 2
+            height: 3
+            id: 1
+            pos:
+            - -7.0
+            - 0.0
+            - 6.0
+            r: 3
+            shape: oring
+            type: positive
+            width: 2
+      - depth: 2
+        height: 3
+        id: 1
+        pos: *id134
+        r: 3
+        shape: oring
+        type: positive
+        width: 2
+      pos:
+      - 0.5
+      - 14.75
+      - 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      type: rotation
+      typetype: positive
+  - - objects:
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id135
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id135
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id135
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 1.9
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id136
+          - 0
+          - 0
+          - -6.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id136
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id136
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id137
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id137
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id137
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      pos:
+      - -7.5
+      - 15
+      - 6
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - objects:
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id138
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id138
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id138
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 1.9
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id139
+          - 0
+          - 0
+          - -6.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id139
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id139
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id140
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id140
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id140
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      pos:
+      - -7.5
+      - 0
+      - 6
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - objects:
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id141
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id141
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id141
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 1.9
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id142
+          - 0
+          - 0
+          - -6.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id142
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id142
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 1.7
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 2
+      - - depth: 6
+          h: 6
+          height: 3
+          inclusion: laser
+          m: '#'
+          pos: &id143
+          - 0
+          - 0
+          - -6.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 3dpr
+          m: '#'
+          pos: *id143
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+        - depth: 6
+          h: 6
+          height: 3
+          inclusion: 'true'
+          m: '#'
+          pos: *id143
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 2
+      pos:
+      - -7.5
+      - -15
+      - 6
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  components_objects:
+  - filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - -7.5
+    - 0
+    - 0
+    radius: 5
+    radius_rounded: 1
+    save_type: none
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 14
+    - 44
+    - 6
+    thickness: 6
+    type: positive
+    width: 2
+  - depth: 6
+    filter: ''
+    height: 3
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: false
+    nut: true
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 7.5
+    - -22.0
+    - 7
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_screw_countersunk
+    thickness: 6
+    type: n
+    width: 2
+  - depth: 22.0
+    filter: ''
+    height: 3
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: false
+    nut: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 7.5
+    - -22.0
+    - 7
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_screw_countersunk
+    thickness: 6
+    type: n
+    width: 2
+  - depth: 8
+    filter: ''
+    height: 3
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: false
+    nut: true
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 7.5
+    - -22.0
+    - 7
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_screw_countersunk
+    thickness: 6
+    type: n
+    width: 2
+  - depth: 6
+    filter: ''
+    height: 3
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: false
+    nut: true
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 7.5
+    - 22.0
+    - 7
+    radius_name: m3
+    rot:
+    - 270
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_screw_countersunk
+    thickness: 6
+    type: n
+    width: 2
+  - depth: 22.0
+    filter: ''
+    height: 3
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: false
+    nut: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 7.5
+    - 22.0
+    - 7
+    radius_name: m3
+    rot:
+    - 270
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_screw_countersunk
+    thickness: 6
+    type: n
+    width: 2
+  - filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 7.5
+    - -15.0
+    - 6.0
+    radius: 5.0
+    radius_rounded: 1
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 10
+    - 12.0
+    - 7.0
+    thickness: 6
+    type: positive
+    width: 2
+  - filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 7.5
+    - -0.25
+    - 6.0
+    radius: 5.0
+    radius_rounded: 1
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 10
+    - 12.0
+    - 7.0
+    thickness: 6
+    type: positive
+    width: 2
+  - filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 7.5
+    - 14.75
+    - 6.0
+    radius: 5.0
+    radius_rounded: 1
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 10
+    - 12.0
+    - 7.0
+    thickness: 6
+    type: positive
+    width: 2
+  - filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 0.5
+    - -15.0
+    - 3.0
+    radius: 3
+    radius_rounded: 1
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 20
+    - 6
+    - 7.0
+    thickness: 6
+    type: positive
+    width: 2
+  - filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 0.5
+    - -0.25
+    - 3.0
+    radius: 3
+    radius_rounded: 1
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 20
+    - 6
+    - 7.0
+    thickness: 6
+    type: positive
+    width: 2
+  - filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 0.5
+    - 14.75
+    - 3.0
+    radius: 3
+    radius_rounded: 1
+    rot:
+    - 90
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 20
+    - 6
+    - 7.0
+    thickness: 6
+    type: positive
+    width: 2
+  - depth: 6
+    filter: ''
+    height: 3
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - -7.5
+    - 15
+    - 6
+    radius_name: m3
+    rot:
+    - 0
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_screw_countersunk
+    thickness: 6
+    type: n
+    width: 2
+  - depth: 6
+    filter: ''
+    height: 3
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - -7.5
+    - 0
+    - 6
+    radius_name: m3
+    rot:
+    - 0
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_screw_countersunk
+    thickness: 6
+    type: n
+    width: 2
+  - depth: 6
+    filter: ''
+    height: 3
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: false
+    oomp_classification: project
+    oomp_color: oomlout_oobb_hinge
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - -7.5
+    - -15
+    - 6
+    radius_name: m3
+    rot:
+    - 0
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_screw_countersunk
+    thickness: 6
+    type: n
+    width: 2
+  components_string:
+  - oobb_rounded_rectangle_rounded_shape_positive_type_-7.5_0_0_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_14_44_6_size_5_radius_1_radius_rounded
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_7.5_-22.0_7_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_90_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_22.0_depth_7.5_-22.0_7_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_false_nut_90_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_8_depth_7.5_-22.0_7_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_90_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_7.5_22.0_7_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_270_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_22.0_depth_7.5_22.0_7_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_false_nut_270_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_-15.0_6.0_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12.0_7.0_size_1_radius_rounded_5.0_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_-0.25_6.0_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12.0_7.0_size_1_radius_rounded_5.0_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_14.75_6.0_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12.0_7.0_size_1_radius_rounded_5.0_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_0.5_-15.0_3.0_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_7.0_size_1_radius_rounded_3_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_0.5_-0.25_3.0_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_7.0_size_1_radius_rounded_3_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_0.5_14.75_3.0_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_7.0_size_1_radius_rounded_3_radius_90_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_-7.5_15_6_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_0_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_-7.5_0_6_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_0_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_-7.5_-15_6_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_0_0_0_rot
+  description: oomlout oobb hinge hinge 2x3x6
+  description_extra: ''
+  description_main: 2_width_3_height_6_mm_depth
+  folder: C:\gh\oomlout_oobb_version_4_generated_parts\parts\oobb_part_oomlout_oobb_hinge_hinge_2_width_3_height_6_mm_depth
+  height: 3
+  height_mm: 44
+  id: oobb_part_oomlout_oobb_hinge_hinge_2_width_3_height_6_mm_depth
+  link_main: https://github.com/oomlout/oomlout_oobb_version_4_generated_parts/tree/main/navigation_oomp/oobb/part/oomlout_oobb_hinge_hinge/2_width_3_height_6_mm_depth/part
+  link_redirect: https://github.com/oomlout/oomlout_oobb_version_4_generated_parts/tree/main/parts/oobb_oomlout_oobb_hinge_hinge_02_03_06
+  manufacturer: ''
+  name: Oobb Part Oomlout Oobb Hinge Hinge 2 Width 3 Height 6 mm Depth
+  name_short: 'Oomlout Oobb Hinge Hinge 2x3x6 '
+  part_number: ''
+  short_name: ''
+  size: oomlout_oobb_hinge_hinge
+  thickness: 6
+  thickness_mm: 6
+  type: part
+  width: 2
+  width_mm: 29
+type: github

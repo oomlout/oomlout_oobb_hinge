@@ -1,0 +1,41 @@
+classification: project
+color: oomlout_oobb_hinge
+description_extra: ''
+description_main: hinge_2_width_3_height_6_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+id: project_github_oomlout_oomlout_oobb_hinge_hinge_2_width_3_height_6_mm_depth
+id_oobb: oobb_part_oomlout_oobb_hinge_hinge_2_width_3_height_6_mm_depth
+kwargs:
+  filter: ''
+  height: 3
+  modes:
+  - 3dpr
+  navigation: true
+  oomp_classification: project
+  oomp_color: oomlout_oobb_hinge
+  oomp_description_extra: ''
+  oomp_description_main: hinge_2_width_3_height_6_mm_depth
+  oomp_manufacturer: ''
+  oomp_mode: project
+  oomp_part_number: ''
+  oomp_run: true
+  oomp_size: oomlout
+  oomp_type: github
+  overwrite: true
+  thickness: 6
+  typ: all
+  type: oomlout_oobb_hinge_hinge
+  width: 2
+manufacturer: ''
+name: hinge
+part_number: ''
+project_name: C:\gh\oomlout_oobb_hinge
+size: oomlout
+type: github
