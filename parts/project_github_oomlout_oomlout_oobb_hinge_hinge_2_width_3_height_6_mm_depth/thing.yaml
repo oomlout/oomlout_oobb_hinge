@@ -51,7 +51,7 @@ thing:
         r: 5
         shape: rounded_rectangle
         size:
-        - 17
+        - 16.5
         - 44
         - 4
         type: positive
@@ -64,7 +64,7 @@ thing:
         r: 4
         shape: rounded_rectangle
         size:
-        - 15
+        - 14.5
         - 42
         - 1
         type: positive
@@ -77,7 +77,7 @@ thing:
         r: 4
         shape: rounded_rectangle
         size:
-        - 15
+        - 14.5
         - 42
         - 1
         type: positive
@@ -87,7 +87,7 @@ thing:
             height: 3
             inclusion: laser
             pos: &id001
-            - 7.5
+            - 7.25
             - 17.0
             - 1.0
             r: 1
@@ -125,7 +125,7 @@ thing:
             height: 3
             inclusion: laser
             pos: &id003
-            - -7.5
+            - -7.25
             - 17.0
             - 1.0
             r: 1
@@ -163,7 +163,7 @@ thing:
             height: 3
             inclusion: laser
             pos: &id005
-            - 7.5
+            - 7.25
             - 17.0
             - 5.0
             r: 1
@@ -201,7 +201,7 @@ thing:
             height: 3
             inclusion: laser
             pos: &id007
-            - -7.5
+            - -7.25
             - 17.0
             - 5.0
             r: 1
@@ -234,12 +234,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 7
-            h: 7
+      - - - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: laser
             pos: &id009
-            - -3.5
+            - -3.25
             - 21.0
             - 1.0
             r: 1
@@ -251,8 +251,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 7
-            h: 7
+          - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: 3dpr
             pos: *id009
@@ -261,8 +261,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 7
-            h: 7
+          - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: 'true'
             pos: *id009
@@ -272,12 +272,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 7
-            h: 7
+      - - - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: laser
             pos: &id011
-            - -3.5
+            - -3.25
             - -21.0
             - 1.0
             r: 1
@@ -289,8 +289,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 7
-            h: 7
+          - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: 3dpr
             pos: *id011
@@ -299,8 +299,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 7
-            h: 7
+          - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: 'true'
             pos: *id011
@@ -310,12 +310,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 7
-            h: 7
+      - - - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: laser
             pos: &id013
-            - -3.5
+            - -3.25
             - 21.0
             - 5.0
             r: 1
@@ -327,8 +327,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 7
-            h: 7
+          - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: 3dpr
             pos: *id013
@@ -337,8 +337,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 7
-            h: 7
+          - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: 'true'
             pos: *id013
@@ -348,12 +348,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 7
-            h: 7
+      - - - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: laser
             pos: &id015
-            - -3.5
+            - -3.25
             - -21.0
             - 5.0
             r: 1
@@ -365,8 +365,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 7
-            h: 7
+          - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: 3dpr
             pos: *id015
@@ -375,8 +375,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 7
-            h: 7
+          - depth: 6.5
+            h: 6.5
             height: 3
             inclusion: 'true'
             pos: *id015
@@ -390,7 +390,7 @@ thing:
             height: 3
             id: 3
             pos: &id017
-            - -3.5
+            - -3.25
             - -17.0
             - 1
             r: 5
@@ -401,7 +401,7 @@ thing:
             height: 3
             id: 3
             pos:
-            - 3.5
+            - 3.25
             - -17.0
             - 1
             r: 5
@@ -412,7 +412,7 @@ thing:
             height: 3
             id: 3
             pos:
-            - 3.5
+            - 3.25
             - 17.0
             - 1
             r: 5
@@ -423,7 +423,7 @@ thing:
             height: 3
             id: 3
             pos:
-            - -3.5
+            - -3.25
             - 17.0
             - 1
             r: 5
@@ -434,7 +434,7 @@ thing:
             height: 3
             id: 3
             pos:
-            - -3.5
+            - -3.25
             - -17.0
             - 5
             r: 5
@@ -445,7 +445,7 @@ thing:
             height: 3
             id: 3
             pos:
-            - 3.5
+            - 3.25
             - -17.0
             - 5
             r: 5
@@ -456,7 +456,7 @@ thing:
             height: 3
             id: 3
             pos:
-            - 3.5
+            - 3.25
             - 17.0
             - 5
             r: 5
@@ -467,7 +467,7 @@ thing:
             height: 3
             id: 3
             pos:
-            - -3.5
+            - -3.25
             - 17.0
             - 5
             r: 5
@@ -483,7 +483,7 @@ thing:
         type: positive
         width: 2
       pos:
-      - -6.0
+      - -6.25
       - 0
       - 0
       rot:
@@ -1872,7 +1872,7 @@ thing:
           typetype: positive
       pos:
       - 7.5
-      - -22.0
+      - -21.875
       - 7
       rot:
       - 90
@@ -2030,7 +2030,7 @@ thing:
           width: 2
       pos:
       - 7.5
-      - -22.0
+      - -21.875
       - 7
       rot:
       - 90
@@ -2941,7 +2941,7 @@ thing:
           typetype: positive
       pos:
       - 7.5
-      - -22.0
+      - -21.875
       - 7
       rot:
       - 90
@@ -3852,7 +3852,7 @@ thing:
           typetype: positive
       pos:
       - 7.5
-      - 22.0
+      - 22.125
       - 7
       rot:
       - 270
@@ -4010,7 +4010,7 @@ thing:
           width: 2
       pos:
       - 7.5
-      - 22.0
+      - 22.125
       - 7
       rot:
       - 270
@@ -4024,12 +4024,12 @@ thing:
         - 0
         - 0
         - 1
-        r: 5.0
+        r: 5
         shape: rounded_rectangle
         size:
         - 10
-        - 12.0
-        - 5.4
+        - 12
+        - 5.25
         type: positive
         width: 2
       - height: 3
@@ -4037,11 +4037,11 @@ thing:
         - 0
         - 0
         - 0
-        r: 4.0
+        r: 4
         shape: rounded_rectangle
         size:
         - 8
-        - 10.0
+        - 10
         - 1
         type: positive
         width: 2
@@ -4049,17 +4049,17 @@ thing:
         pos:
         - 0
         - 0
-        - 6.4
-        r: 4.0
+        - 6.25
+        r: 4
         shape: rounded_rectangle
         size:
         - 8
-        - 10.0
+        - 10
         - 1
         type: positive
         width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id051
@@ -4075,8 +4075,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id051
@@ -4085,8 +4085,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id051
@@ -4096,8 +4096,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id053
@@ -4113,8 +4113,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id053
@@ -4123,8 +4123,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id053
@@ -4134,14 +4134,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id055
             - 4.0
             - 1.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id056
@@ -4151,8 +4151,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id055
@@ -4161,8 +4161,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id055
@@ -4172,14 +4172,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id057
             - -4.0
             - 1.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id058
@@ -4189,8 +4189,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id057
@@ -4199,8 +4199,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id057
@@ -4210,8 +4210,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
             pos: &id059
@@ -4227,8 +4227,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
             pos: *id059
@@ -4237,8 +4237,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
             pos: *id059
@@ -4248,8 +4248,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
             pos: &id061
@@ -4265,8 +4265,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
             pos: *id061
@@ -4275,8 +4275,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
             pos: *id061
@@ -4286,14 +4286,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
             pos: &id063
             - 0.0
             - 5.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id064
@@ -4303,8 +4303,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
             pos: *id063
@@ -4313,8 +4313,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
             pos: *id063
@@ -4324,14 +4324,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
             pos: &id065
             - 0.0
             - -5.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id066
@@ -4341,8 +4341,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
             pos: *id065
@@ -4351,8 +4351,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
             pos: *id065
@@ -4364,103 +4364,103 @@ thing:
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos: &id067
             - 0.0
             - -1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - -1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - 1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - 1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - -1.0
-            - 6.4
-            r: 5.0
+            - 6.25
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - -1.0
-            - 6.4
-            r: 5.0
+            - 6.25
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - 1.0
-            - 6.4
-            r: 5.0
+            - 6.25
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - 1.0
-            - 6.4
-            r: 5.0
+            - 6.25
+            r: 5
             shape: oring
             type: positive
             width: 2
       - depth: 2
         height: 3
-        id: 3.0
+        id: 3
         pos: *id067
-        r: 5.0
+        r: 5
         shape: oring
         type: positive
         width: 2
       pos:
       - 7.5
-      - -14.6
+      - -0.125
       - 6.0
       rot:
       - 90
@@ -4474,12 +4474,12 @@ thing:
         - 0
         - 0
         - 1
-        r: 5.0
+        r: 5
         shape: rounded_rectangle
         size:
         - 10
-        - 12.0
-        - 5.4
+        - 12
+        - 5.25
         type: positive
         width: 2
       - height: 3
@@ -4487,11 +4487,11 @@ thing:
         - 0
         - 0
         - 0
-        r: 4.0
+        r: 4
         shape: rounded_rectangle
         size:
         - 8
-        - 10.0
+        - 10
         - 1
         type: positive
         width: 2
@@ -4499,17 +4499,17 @@ thing:
         pos:
         - 0
         - 0
-        - 6.4
-        r: 4.0
+        - 6.25
+        r: 4
         shape: rounded_rectangle
         size:
         - 8
-        - 10.0
+        - 10
         - 1
         type: positive
         width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id068
@@ -4525,8 +4525,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id068
@@ -4535,8 +4535,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id068
@@ -4546,8 +4546,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id070
@@ -4563,8 +4563,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id070
@@ -4573,8 +4573,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id070
@@ -4584,14 +4584,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id072
             - 4.0
             - 1.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id073
@@ -4601,8 +4601,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id072
@@ -4611,8 +4611,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id072
@@ -4622,14 +4622,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id074
             - -4.0
             - 1.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id075
@@ -4639,8 +4639,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id074
@@ -4649,8 +4649,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id074
@@ -4660,8 +4660,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
             pos: &id076
@@ -4677,8 +4677,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
             pos: *id076
@@ -4687,8 +4687,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
             pos: *id076
@@ -4698,8 +4698,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
             pos: &id078
@@ -4715,8 +4715,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
             pos: *id078
@@ -4725,8 +4725,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
             pos: *id078
@@ -4736,14 +4736,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
             pos: &id080
             - 0.0
             - 5.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id081
@@ -4753,8 +4753,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
             pos: *id080
@@ -4763,8 +4763,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
             pos: *id080
@@ -4774,14 +4774,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
             pos: &id082
             - 0.0
             - -5.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id083
@@ -4791,8 +4791,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
             pos: *id082
@@ -4801,8 +4801,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
             pos: *id082
@@ -4814,103 +4814,103 @@ thing:
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos: &id084
             - 0.0
             - -1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - -1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - 1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - 1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - -1.0
-            - 6.4
-            r: 5.0
+            - 6.25
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - -1.0
-            - 6.4
-            r: 5.0
+            - 6.25
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - 1.0
-            - 6.4
-            r: 5.0
+            - 6.25
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
             pos:
             - 0.0
             - 1.0
-            - 6.4
-            r: 5.0
+            - 6.25
+            r: 5
             shape: oring
             type: positive
             width: 2
       - depth: 2
         height: 3
-        id: 3.0
+        id: 3
         pos: *id084
-        r: 5.0
+        r: 5
         shape: oring
         type: positive
         width: 2
       pos:
       - 7.5
-      - 0.34999999999999964
+      - 14.875
       - 6.0
       rot:
       - 90
@@ -4920,48 +4920,52 @@ thing:
       typetype: positive
   - - objects:
       - height: 3
+        m: ''
         pos:
         - 0
         - 0
         - 1
-        r: 5.0
+        r: 5
         shape: rounded_rectangle
         size:
         - 10
-        - 12.0
-        - 5.4
+        - 12
+        - 4.875
         type: positive
         width: 2
       - height: 3
+        m: ''
         pos:
         - 0
         - 0
         - 0
-        r: 4.0
+        r: 4
         shape: rounded_rectangle
         size:
         - 8
-        - 10.0
+        - 10
         - 1
         type: positive
         width: 2
       - height: 3
+        m: ''
         pos:
         - 0
         - 0
-        - 6.4
-        r: 4.0
+        - 5.875
+        r: 4
         shape: rounded_rectangle
         size:
         - 8
-        - 10.0
+        - 10
         - 1
         type: positive
         width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
+            m: ''
             pos: &id085
             - 4.0
             - 1.0
@@ -4975,20 +4979,22 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
+            m: ''
             pos: *id085
             r: 1
             rot: *id086
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
+            m: ''
             pos: *id085
             r: 1
             radius: 1
@@ -4996,10 +5002,11 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
+            m: ''
             pos: &id087
             - -4.0
             - 1.0
@@ -5013,20 +5020,22 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
+            m: ''
             pos: *id087
             r: 1
             rot: *id088
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
+            m: ''
             pos: *id087
             r: 1
             radius: 1
@@ -5034,14 +5043,15 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
+            m: ''
             pos: &id089
             - 4.0
             - 1.0
-            - 6.4
+            - 5.875
             r: 1
             radius: 1
             rot: &id090
@@ -5051,20 +5061,22 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
+            m: ''
             pos: *id089
             r: 1
             rot: *id090
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
+            m: ''
             pos: *id089
             r: 1
             radius: 1
@@ -5072,14 +5084,15 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 2.0
-            h: 2.0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
+            m: ''
             pos: &id091
             - -4.0
             - 1.0
-            - 6.4
+            - 5.875
             r: 1
             radius: 1
             rot: &id092
@@ -5089,20 +5102,22 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
+            m: ''
             pos: *id091
             r: 1
             rot: *id092
             shape: cylinder
             type: positive
             width: 2
-          - depth: 2.0
-            h: 2.0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
+            m: ''
             pos: *id091
             r: 1
             radius: 1
@@ -5110,10 +5125,11 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
+            m: ''
             pos: &id093
             - 0.0
             - 5.0
@@ -5127,20 +5143,22 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
+            m: ''
             pos: *id093
             r: 1
             rot: *id094
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
+            m: ''
             pos: *id093
             r: 1
             radius: 1
@@ -5148,10 +5166,11 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
+            m: ''
             pos: &id095
             - 0.0
             - -5.0
@@ -5165,20 +5184,22 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
+            m: ''
             pos: *id095
             r: 1
             rot: *id096
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
+            m: ''
             pos: *id095
             r: 1
             radius: 1
@@ -5186,14 +5207,15 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
+            m: ''
             pos: &id097
             - 0.0
             - 5.0
-            - 6.4
+            - 5.875
             r: 1
             radius: 1
             rot: &id098
@@ -5203,20 +5225,22 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
+            m: ''
             pos: *id097
             r: 1
             rot: *id098
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
+            m: ''
             pos: *id097
             r: 1
             radius: 1
@@ -5224,14 +5248,15 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0.0
-            h: 0.0
+      - - - depth: 0
+            h: 0
             height: 3
             inclusion: laser
+            m: ''
             pos: &id099
             - 0.0
             - -5.0
-            - 6.4
+            - 5.875
             r: 1
             radius: 1
             rot: &id100
@@ -5241,20 +5266,22 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 3dpr
+            m: ''
             pos: *id099
             r: 1
             rot: *id100
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0.0
-            h: 0.0
+          - depth: 0
+            h: 0
             height: 3
             inclusion: 'true'
+            m: ''
             pos: *id099
             r: 1
             radius: 1
@@ -5264,103 +5291,112 @@ thing:
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
+            m: ''
             pos: &id101
             - 0.0
             - -1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
+            m: ''
             pos:
             - 0.0
             - -1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
+            m: ''
             pos:
             - 0.0
             - 1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
+            m: ''
             pos:
             - 0.0
             - 1.0
             - 1
-            r: 5.0
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
+            m: ''
             pos:
             - 0.0
             - -1.0
-            - 6.4
-            r: 5.0
+            - 5.875
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
+            m: ''
             pos:
             - 0.0
             - -1.0
-            - 6.4
-            r: 5.0
+            - 5.875
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
+            m: ''
             pos:
             - 0.0
             - 1.0
-            - 6.4
-            r: 5.0
+            - 5.875
+            r: 5
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 3.0
+            id: 3
+            m: ''
             pos:
             - 0.0
             - 1.0
-            - 6.4
-            r: 5.0
+            - 5.875
+            r: 5
             shape: oring
             type: positive
             width: 2
       - depth: 2
         height: 3
-        id: 3.0
+        id: 3
+        m: ''
         pos: *id101
-        r: 5.0
+        r: 5
         shape: oring
         type: positive
         width: 2
       pos:
       - 7.5
-      - 15.35
+      - -15.125
       - 6.0
       rot:
       - 90
@@ -5374,12 +5410,12 @@ thing:
         - 0
         - 0
         - 1
-        r: 3
+        r: 2
         shape: rounded_rectangle
         size:
         - 20
         - 6
-        - 5.4
+        - 5.25
         type: positive
         width: 2
       - height: 3
@@ -5387,7 +5423,7 @@ thing:
         - 0
         - 0
         - 0
-        r: 2
+        r: 1
         shape: rounded_rectangle
         size:
         - 18
@@ -5399,8 +5435,8 @@ thing:
         pos:
         - 0
         - 0
-        - 6.4
-        r: 2
+        - 6.25
+        r: 1
         shape: rounded_rectangle
         size:
         - 18
@@ -5408,13 +5444,13 @@ thing:
         - 1
         type: positive
         width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id102
             - 9.0
-            - 0.0
+            - 1.0
             - 1.0
             r: 1
             radius: 1
@@ -5425,8 +5461,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id102
@@ -5435,8 +5471,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id102
@@ -5446,13 +5482,13 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id104
             - -9.0
-            - 0.0
+            - 1.0
             - 1.0
             r: 1
             radius: 1
@@ -5463,8 +5499,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id104
@@ -5473,8 +5509,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id104
@@ -5484,14 +5520,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id106
             - 9.0
-            - 0.0
-            - 6.4
+            - 1.0
+            - 6.25
             r: 1
             radius: 1
             rot: &id107
@@ -5501,8 +5537,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id106
@@ -5511,8 +5547,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id106
@@ -5522,14 +5558,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id108
             - -9.0
-            - 0.0
-            - 6.4
+            - 1.0
+            - 6.25
             r: 1
             radius: 1
             rot: &id109
@@ -5539,8 +5575,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id108
@@ -5549,8 +5585,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id108
@@ -5560,12 +5596,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id110
-            - -7.0
+            - -8.0
             - 2.0
             - 1.0
             r: 1
@@ -5577,8 +5613,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id110
@@ -5587,8 +5623,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id110
@@ -5598,12 +5634,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id112
-            - -7.0
+            - -8.0
             - -2.0
             - 1.0
             r: 1
@@ -5615,8 +5651,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id112
@@ -5625,8 +5661,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id112
@@ -5636,14 +5672,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id114
-            - -7.0
+            - -8.0
             - 2.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id115
@@ -5653,8 +5689,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id114
@@ -5663,8 +5699,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id114
@@ -5674,14 +5710,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id116
-            - -7.0
+            - -8.0
             - -2.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id117
@@ -5691,8 +5727,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id116
@@ -5701,8 +5737,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id116
@@ -5714,103 +5750,103 @@ thing:
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos: &id118
-            - -7.0
-            - 0.0
+            - -8.0
+            - -1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
+            - 8.0
+            - -1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
+            - 8.0
+            - 1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
+            - -8.0
+            - 1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - -8.0
+            - -1.0
+            - 6.25
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - 8.0
+            - -1.0
+            - 6.25
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - 8.0
+            - 1.0
+            - 6.25
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - -8.0
+            - 1.0
+            - 6.25
+            r: 2
             shape: oring
             type: positive
             width: 2
       - depth: 2
         height: 3
-        id: 1
+        id: 0
         pos: *id118
-        r: 3
+        r: 2
         shape: oring
         type: positive
         width: 2
       pos:
-      - 0.5
-      - -14.6
+      - 2.5
+      - -0.125
       - 3.0
       rot:
       - 90
@@ -5824,12 +5860,12 @@ thing:
         - 0
         - 0
         - 1
-        r: 3
+        r: 2
         shape: rounded_rectangle
         size:
         - 20
         - 6
-        - 5.4
+        - 5.25
         type: positive
         width: 2
       - height: 3
@@ -5837,7 +5873,7 @@ thing:
         - 0
         - 0
         - 0
-        r: 2
+        r: 1
         shape: rounded_rectangle
         size:
         - 18
@@ -5849,8 +5885,8 @@ thing:
         pos:
         - 0
         - 0
-        - 6.4
-        r: 2
+        - 6.25
+        r: 1
         shape: rounded_rectangle
         size:
         - 18
@@ -5858,13 +5894,13 @@ thing:
         - 1
         type: positive
         width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id119
             - 9.0
-            - 0.0
+            - 1.0
             - 1.0
             r: 1
             radius: 1
@@ -5875,8 +5911,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id119
@@ -5885,8 +5921,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id119
@@ -5896,13 +5932,13 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id121
             - -9.0
-            - 0.0
+            - 1.0
             - 1.0
             r: 1
             radius: 1
@@ -5913,8 +5949,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id121
@@ -5923,8 +5959,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id121
@@ -5934,14 +5970,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id123
             - 9.0
-            - 0.0
-            - 6.4
+            - 1.0
+            - 6.25
             r: 1
             radius: 1
             rot: &id124
@@ -5951,8 +5987,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id123
@@ -5961,8 +5997,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id123
@@ -5972,14 +6008,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id125
             - -9.0
-            - 0.0
-            - 6.4
+            - 1.0
+            - 6.25
             r: 1
             radius: 1
             rot: &id126
@@ -5989,8 +6025,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id125
@@ -5999,8 +6035,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id125
@@ -6010,12 +6046,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id127
-            - -7.0
+            - -8.0
             - 2.0
             - 1.0
             r: 1
@@ -6027,8 +6063,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id127
@@ -6037,8 +6073,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id127
@@ -6048,12 +6084,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id129
-            - -7.0
+            - -8.0
             - -2.0
             - 1.0
             r: 1
@@ -6065,8 +6101,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id129
@@ -6075,8 +6111,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id129
@@ -6086,14 +6122,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id131
-            - -7.0
+            - -8.0
             - 2.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id132
@@ -6103,8 +6139,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id131
@@ -6113,8 +6149,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id131
@@ -6124,14 +6160,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id133
-            - -7.0
+            - -8.0
             - -2.0
-            - 6.4
+            - 6.25
             r: 1
             radius: 1
             rot: &id134
@@ -6141,8 +6177,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id133
@@ -6151,8 +6187,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id133
@@ -6164,103 +6200,103 @@ thing:
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos: &id135
-            - -7.0
-            - 0.0
+            - -8.0
+            - -1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
+            - 8.0
+            - -1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
+            - 8.0
+            - 1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
+            - -8.0
+            - 1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - -8.0
+            - -1.0
+            - 6.25
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - 8.0
+            - -1.0
+            - 6.25
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - 8.0
+            - 1.0
+            - 6.25
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - -8.0
+            - 1.0
+            - 6.25
+            r: 2
             shape: oring
             type: positive
             width: 2
       - depth: 2
         height: 3
-        id: 1
+        id: 0
         pos: *id135
-        r: 3
+        r: 2
         shape: oring
         type: positive
         width: 2
       pos:
-      - 0.5
-      - 0.34999999999999964
+      - 2.5
+      - 14.875
       - 3.0
       rot:
       - 90
@@ -6274,12 +6310,12 @@ thing:
         - 0
         - 0
         - 1
-        r: 3
+        r: 2
         shape: rounded_rectangle
         size:
         - 20
         - 6
-        - 5.4
+        - 4.875
         type: positive
         width: 2
       - height: 3
@@ -6287,7 +6323,7 @@ thing:
         - 0
         - 0
         - 0
-        r: 2
+        r: 1
         shape: rounded_rectangle
         size:
         - 18
@@ -6299,8 +6335,8 @@ thing:
         pos:
         - 0
         - 0
-        - 6.4
-        r: 2
+        - 5.875
+        r: 1
         shape: rounded_rectangle
         size:
         - 18
@@ -6308,13 +6344,13 @@ thing:
         - 1
         type: positive
         width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id136
             - 9.0
-            - 0.0
+            - 1.0
             - 1.0
             r: 1
             radius: 1
@@ -6325,8 +6361,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id136
@@ -6335,8 +6371,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id136
@@ -6346,13 +6382,13 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id138
             - -9.0
-            - 0.0
+            - 1.0
             - 1.0
             r: 1
             radius: 1
@@ -6363,8 +6399,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id138
@@ -6373,8 +6409,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id138
@@ -6384,14 +6420,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id140
             - 9.0
-            - 0.0
-            - 6.4
+            - 1.0
+            - 5.875
             r: 1
             radius: 1
             rot: &id141
@@ -6401,8 +6437,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id140
@@ -6411,8 +6447,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id140
@@ -6422,14 +6458,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 0
-            h: 0
+      - - - depth: 2
+            h: 2
             height: 3
             inclusion: laser
             pos: &id142
             - -9.0
-            - 0.0
-            - 6.4
+            - 1.0
+            - 5.875
             r: 1
             radius: 1
             rot: &id143
@@ -6439,8 +6475,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 3dpr
             pos: *id142
@@ -6449,8 +6485,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 0
-            h: 0
+          - depth: 2
+            h: 2
             height: 3
             inclusion: 'true'
             pos: *id142
@@ -6460,12 +6496,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id144
-            - -7.0
+            - -8.0
             - 2.0
             - 1.0
             r: 1
@@ -6477,8 +6513,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id144
@@ -6487,8 +6523,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id144
@@ -6498,12 +6534,12 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id146
-            - -7.0
+            - -8.0
             - -2.0
             - 1.0
             r: 1
@@ -6515,8 +6551,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id146
@@ -6525,8 +6561,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id146
@@ -6536,14 +6572,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id148
-            - -7.0
+            - -8.0
             - 2.0
-            - 6.4
+            - 5.875
             r: 1
             radius: 1
             rot: &id149
@@ -6553,8 +6589,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id148
@@ -6563,8 +6599,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id148
@@ -6574,14 +6610,14 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-      - - - depth: 14
-            h: 14
+      - - - depth: 16
+            h: 16
             height: 3
             inclusion: laser
             pos: &id150
-            - -7.0
+            - -8.0
             - -2.0
-            - 6.4
+            - 5.875
             r: 1
             radius: 1
             rot: &id151
@@ -6591,8 +6627,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 3dpr
             pos: *id150
@@ -6601,8 +6637,8 @@ thing:
             shape: cylinder
             type: positive
             width: 2
-          - depth: 14
-            h: 14
+          - depth: 16
+            h: 16
             height: 3
             inclusion: 'true'
             pos: *id150
@@ -6614,103 +6650,103 @@ thing:
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos: &id152
-            - -7.0
-            - 0.0
+            - -8.0
+            - -1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
+            - 8.0
+            - -1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
+            - 8.0
+            - 1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
+            - -8.0
+            - 1.0
             - 1
-            r: 3
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - -8.0
+            - -1.0
+            - 5.875
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - 8.0
+            - -1.0
+            - 5.875
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - 7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - 8.0
+            - 1.0
+            - 5.875
+            r: 2
             shape: oring
             type: positive
             width: 2
       - - - depth: 2
             height: 3
-            id: 1
+            id: 0
             pos:
-            - -7.0
-            - 0.0
-            - 6.4
-            r: 3
+            - -8.0
+            - 1.0
+            - 5.875
+            r: 2
             shape: oring
             type: positive
             width: 2
       - depth: 2
         height: 3
-        id: 1
+        id: 0
         pos: *id152
-        r: 3
+        r: 2
         shape: oring
         type: positive
         width: 2
       pos:
-      - 0.5
-      - 15.35
+      - 2.5
+      - -15.125
       - 3.0
       rot:
       - 90
@@ -7210,7 +7246,7 @@ thing:
     oomp_type: github
     overwrite: true
     pos:
-    - -6.0
+    - -6.25
     - 0
     - 0
     radius: 5
@@ -7218,7 +7254,7 @@ thing:
     save_type: all
     shape: oobb_rounded_rectangle_rounded
     size:
-    - 17
+    - 16.5
     - 44
     - 6
     thickness: 6
@@ -7276,7 +7312,7 @@ thing:
     overwrite: true
     pos:
     - 7.5
-    - -22.0
+    - -21.875
     - 7
     radius_name: m3
     rot:
@@ -7310,7 +7346,7 @@ thing:
     overwrite: true
     pos:
     - 7.5
-    - -22.0
+    - -21.875
     - 7
     radius_name: m3
     rot:
@@ -7344,7 +7380,7 @@ thing:
     overwrite: true
     pos:
     - 7.5
-    - -22.0
+    - -21.875
     - 7
     radius_name: m3
     rot:
@@ -7378,7 +7414,7 @@ thing:
     overwrite: true
     pos:
     - 7.5
-    - 22.0
+    - 22.125
     - 7
     radius_name: m3
     rot:
@@ -7412,7 +7448,7 @@ thing:
     overwrite: true
     pos:
     - 7.5
-    - 22.0
+    - 22.125
     - 7
     radius_name: m3
     rot:
@@ -7443,9 +7479,9 @@ thing:
     overwrite: true
     pos:
     - 7.5
-    - -14.6
+    - -0.125
     - 6.0
-    radius: 5.0
+    radius: 5
     radius_rounded: 1
     rot:
     - 90
@@ -7455,8 +7491,8 @@ thing:
     shape: oobb_rounded_rectangle_rounded
     size:
     - 10
-    - 12.0
-    - 7.4
+    - 12
+    - 7.25
     thickness: 6
     typ: all
     type: positive
@@ -7479,9 +7515,9 @@ thing:
     overwrite: true
     pos:
     - 7.5
-    - 0.34999999999999964
+    - 14.875
     - 6.0
-    radius: 5.0
+    radius: 5
     radius_rounded: 1
     rot:
     - 90
@@ -7491,14 +7527,15 @@ thing:
     shape: oobb_rounded_rectangle_rounded
     size:
     - 10
-    - 12.0
-    - 7.4
+    - 12
+    - 7.25
     thickness: 6
     typ: all
     type: positive
     width: 2
   - filter: ''
     height: 3
+    m: ''
     modes:
     - 3dpr
     navigation: true
@@ -7515,9 +7552,9 @@ thing:
     overwrite: true
     pos:
     - 7.5
-    - 15.35
+    - -15.125
     - 6.0
-    radius: 5.0
+    radius: 5
     radius_rounded: 1
     rot:
     - 90
@@ -7527,8 +7564,8 @@ thing:
     shape: oobb_rounded_rectangle_rounded
     size:
     - 10
-    - 12.0
-    - 7.4
+    - 12
+    - 6.875
     thickness: 6
     typ: all
     type: positive
@@ -7550,10 +7587,10 @@ thing:
     oomp_type: github
     overwrite: true
     pos:
-    - 0.5
-    - -14.6
+    - 2.5
+    - -0.125
     - 3.0
-    radius: 3
+    radius: 2
     radius_rounded: 1
     rot:
     - 90
@@ -7564,7 +7601,7 @@ thing:
     size:
     - 20
     - 6
-    - 7.4
+    - 7.25
     thickness: 6
     typ: all
     type: positive
@@ -7586,10 +7623,10 @@ thing:
     oomp_type: github
     overwrite: true
     pos:
-    - 0.5
-    - 0.34999999999999964
+    - 2.5
+    - 14.875
     - 3.0
-    radius: 3
+    radius: 2
     radius_rounded: 1
     rot:
     - 90
@@ -7600,7 +7637,7 @@ thing:
     size:
     - 20
     - 6
-    - 7.4
+    - 7.25
     thickness: 6
     typ: all
     type: positive
@@ -7622,10 +7659,10 @@ thing:
     oomp_type: github
     overwrite: true
     pos:
-    - 0.5
-    - 15.35
+    - 2.5
+    - -15.125
     - 3.0
-    radius: 3
+    radius: 2
     radius_rounded: 1
     rot:
     - 90
@@ -7636,7 +7673,7 @@ thing:
     size:
     - 20
     - 6
-    - 7.4
+    - 6.875
     thickness: 6
     typ: all
     type: positive
@@ -7741,19 +7778,19 @@ thing:
     type: n
     width: 2
   components_string:
-  - oobb_rounded_rectangle_rounded_shape_positive_type_-6.0_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_17_44_6_size_5_radius_1_radius_rounded
+  - oobb_rounded_rectangle_rounded_shape_positive_type_-6.25_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_16.5_44_6_size_5_radius_1_radius_rounded
   - oobb_holes_shape_p_type_m3_radius_name_6_depth_-7.5_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_both_holes_perimeter_holes
-  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_7.5_-22.0_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_90_0_0_rot
-  - oobb_screw_countersunk_shape_n_type_m3_radius_name_22.0_depth_7.5_-22.0_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_false_nut_90_0_0_rot
-  - oobb_screw_countersunk_shape_n_type_m3_radius_name_8_depth_7.5_-22.0_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_90_0_0_rot
-  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_7.5_22.0_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_270_0_0_rot
-  - oobb_screw_countersunk_shape_n_type_m3_radius_name_22.0_depth_7.5_22.0_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_false_nut_270_0_0_rot
-  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_-14.6_6.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12.0_7.4_size_1_radius_rounded_5.0_radius_90_0_0_rot
-  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_0.34999999999999964_6.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12.0_7.4_size_1_radius_rounded_5.0_radius_90_0_0_rot
-  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_15.35_6.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12.0_7.4_size_1_radius_rounded_5.0_radius_90_0_0_rot
-  - oobb_rounded_rectangle_rounded_shape_positive_type_0.5_-14.6_3.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_7.4_size_1_radius_rounded_3_radius_90_0_0_rot
-  - oobb_rounded_rectangle_rounded_shape_positive_type_0.5_0.34999999999999964_3.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_7.4_size_1_radius_rounded_3_radius_90_0_0_rot
-  - oobb_rounded_rectangle_rounded_shape_positive_type_0.5_15.35_3.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_7.4_size_1_radius_rounded_3_radius_90_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_7.5_-21.875_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_90_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_22.0_depth_7.5_-21.875_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_false_nut_90_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_8_depth_7.5_-21.875_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_90_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_7.5_22.125_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_true_nut_270_0_0_rot
+  - oobb_screw_countersunk_shape_n_type_m3_radius_name_22.0_depth_7.5_22.125_7_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_false_nut_270_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_-0.125_6.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12_7.25_size_1_radius_rounded_5_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_14.875_6.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12_7.25_size_1_radius_rounded_5_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_7.5_-15.125_6.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_10_12_6.875_size_1_radius_rounded_5_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_2.5_-0.125_3.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_7.25_size_1_radius_rounded_2_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_2.5_14.875_3.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_7.25_size_1_radius_rounded_2_radius_90_0_0_rot
+  - oobb_rounded_rectangle_rounded_shape_positive_type_2.5_-15.125_3.0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_20_6_6.875_size_1_radius_rounded_2_radius_90_0_0_rot
   - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_-7.5_15_6_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_0_0_0_rot
   - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_-7.5_0_6_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_0_0_0_rot
   - oobb_screw_countersunk_shape_n_type_m3_radius_name_6_depth_-7.5_-15_6_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2_width_3_height_6_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_hinge_oomp_color_0_0_0_rot

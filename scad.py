@@ -226,7 +226,7 @@ def get_hinge(thing, **kwargs):
         p3 = copy.deepcopy(kwargs)
         p3["type"] = "positive"
         p3["shape"] = f"oobb_rounded_rectangle_rounded"    
-        wid_extra = 3
+        wid_extra = 2.5
         wid = ((width-1) * 15) - 1 + wid_extra
         hei = ((height) * 15) - 1
         dep = (depth)
@@ -257,8 +257,9 @@ def get_hinge(thing, **kwargs):
         oobb_base.append_full(thing,**p3)
 
     #add hole and screws
+    clearance = 0.25
     shift_x = (width-1) * 15 - 15/2
-    shift_y = ((height * 15)-1) / 2
+    shift_y = ((height * 15)-1) / 2 - clearance/2
     shift_z = depth + 1
     if True:
         p3 = copy.deepcopy(kwargs)
@@ -301,12 +302,13 @@ def get_hinge(thing, **kwargs):
         p6["depth"] = ((height * 15)-1) /2
         oobb_base.append_full(thing,**p6)
     #rounded rectangle tounded to hold screw
-    clearance = 0.1
+    #clearance = 0.25
+    
     dep = 7.5 - clearance
     dep_hinge_tooth = dep
     
     extra_x = 0
-    extra_z = 2.0
+    extra_z = 2
     if True:
         #screw_holder
         p3 = copy.deepcopy(kwargs)
@@ -318,7 +320,7 @@ def get_hinge(thing, **kwargs):
         size = [wid, hei, dep]
         p3["size"] = size
         p3["radius_rounded"] = 1
-        p3["radius"] = (10)/2
+        p3["radius"] = 5
         pos1 = copy.deepcopy(pos)             
         pos1[0] += shift_x  - extra_x/2
         pos1[1] += -shift_y + dep
@@ -326,16 +328,26 @@ def get_hinge(thing, **kwargs):
         p3["pos"] = pos1
         poss = []
         pos11 = copy.deepcopy(pos1)
-        poss.append(pos11)
+        #poss.append(pos11)
         for i in range(0,height-1):
             pos12 = copy.deepcopy(pos1)
-            pos12[1] += 15 * (i+1) - clearance/2
+            pos12[1] += -1/2 + 15 * (i+1)
             poss.append(pos12)
         p3["pos"] = poss
         rot1 = copy.deepcopy(rot)
         rot1[0] += 90
         p3["rot"] = rot1
+        #p3["m"] = "#"
+        p33 = copy.deepcopy(p3)
+        change = clearance/2 - 1/2
+        dep2 = dep + change
+        p33["size"] = [wid, hei, dep2]
+        pos33 = copy.deepcopy(pos1)
+        pos33[1] += change - clearance/2
+        p33["pos"] = pos33
+        p33["m"] = ""
         oobb_base.append_full(thing,**p3)
+        oobb_base.append_full(thing,**p33)
         #connect to the hing bottom
         if True:
             p3 = copy.deepcopy(kwargs)
@@ -347,23 +359,32 @@ def get_hinge(thing, **kwargs):
             size = [wid, hei, dep]
             p3["size"] = size
             p3["radius_rounded"] = 1
-            p3["radius"] = 3
+            p3["radius"] = 2
             pos2 = copy.deepcopy(pos1)             
-            pos2[0] += -wid/2 +1 + 2
+            pos2[0] += -wid/2 +1 + 4
             pos2[1] += 0
             pos2[2] += -depth/2-1 + extra_z/2
             poss = []
             pos11 = copy.deepcopy(pos2)
-            poss.append(pos11)
+            #poss.append(pos11)
             for i in range(0,height-1):
                 pos12 = copy.deepcopy(pos2)
-                pos12[1] += 15 * (i+1) - clearance/2
+                pos12[1] += -1/2 + 15 * (i+1)
                 poss.append(pos12)
             p3["pos"] = poss
             rot1 = copy.deepcopy(rot)
             rot1[0] += 90
             p3["rot"] = rot1
+            p33 = copy.deepcopy(p3)
+            change = clearance/2 - 1/2
+            dep2 = dep + change
+            p33["size"] = [wid, hei, dep2]
+            pos33 = copy.deepcopy(pos2)
+            pos33[1] += change - clearance/2
+            p33["pos"] = pos33
+            #p3["m"] = "#" 
             oobb_base.append_full(thing,**p3)
+            oobb_base.append_full(thing,**p33)
         #negative for clearance
         if False:
             p3 = copy.deepcopy(kwargs)
@@ -384,7 +405,7 @@ def get_hinge(thing, **kwargs):
             rot1 = copy.deepcopy(rot)
             rot1[0] += 90
             p3["rot"] = rot1
-            p3["m"] = "#"
+            #p3["m"] = "#"
             oobb_base.append_full(thing,**p3)
 
     #add holes for screws
